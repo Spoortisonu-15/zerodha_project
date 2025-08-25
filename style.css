@@ -1,0 +1,15 @@
+.logo{
+    height:250px;
+    width:200px;
+}
+.landing{
+    height: 900px;
+    width: 1000px;
+}
+.head{
+    display: flex;
+    justify-content: space-evenly;
+}
+.navigate{
+    justify-content: first baseline;
+}
